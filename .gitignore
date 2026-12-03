@@ -1,0 +1,7 @@
+__pycache__/
+.vscode/
+*.pyc
+*.pdf
+*.ppt
+*.pptx
+refernce/
