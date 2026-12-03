@@ -17,7 +17,7 @@ Gisma University of Applied Sciences.
 ## Installation
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/adithmanoj17577xg-boop/library_system.git
 cd library_system
 ```
 
