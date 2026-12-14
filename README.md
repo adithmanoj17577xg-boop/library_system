@@ -8,6 +8,10 @@ between runs.
 Built for module B100 *Introduction to Computer Programming with Python*,
 Gisma University of Applied Sciences.
 
+**Module:** Introduction to Computer Programming with Python – Gisma University of Applied Sciences
+**Author:** Adith Manoj (Student ID:GH1050168)
+
+
 ## Requirements
 
 - Python 3.8 or newer
